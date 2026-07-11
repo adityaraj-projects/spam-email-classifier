@@ -1,0 +1,23 @@
+{
+  "train_accuracy": 99.8,
+  "test_accuracy": 100.0,
+  "precision": 100.0,
+  "recall": 100.0,
+  "f1_score": 100.0,
+  "dataset_size": 638,
+  "train_size": 510,
+  "test_size": 128,
+  "spam_count": 257,
+  "ham_count": 381,
+  "vocab_size": 508,
+  "confusion_matrix": [
+    [
+      76,
+      0
+    ],
+    [
+      0,
+      52
+    ]
+  ]
+}
